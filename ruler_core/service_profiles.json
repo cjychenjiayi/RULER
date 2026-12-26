@@ -1,0 +1,63 @@
+{
+  "python": "3.11",
+  "command": [
+    "<python>",
+    "-m",
+    "vllm.entrypoints.openai.api_server",
+    "--model",
+    "<weights>",
+    "--served-model-name",
+    "<model>",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "<port>",
+    "--attention-backend",
+    "TRITON_ATTN",
+    "--max-model-len",
+    "32768",
+    "--max-num-seqs",
+    "1",
+    "--no-enable-prefix-caching",
+    "--default-chat-template-kwargs",
+    "{\"enable_thinking\":false}",
+    "--disable-uvicorn-access-log",
+    "--compilation-config",
+    "{\"cudagraph_capture_sizes\":[1]}",
+    "--seed",
+    "0",
+    "--max-num-batched-tokens",
+    "8192",
+    "--enable-chunked-prefill",
+    "--async-scheduling"
+  ],
+  "profiles": {
+    "ruler": {
+      "model": "qwen3-4b-awq-local",
+      "args": [
+        "--dtype",
+        "float16",
+        "--quantization",
+        "awq",
+        "--gpu-memory-utilization",
+        "0.22"
+      ]
+    },
+    "point_llm": {
+      "model": "qwen3-8b-local",
+      "args": [
+        "--dtype",
+        "bfloat16",
+        "--gpu-memory-utilization",
+        "0.38"
+      ]
+    }
+  },
+  "environment": {
+    "HF_HUB_OFFLINE": "1",
+    "VLLM_BATCH_INVARIANT": "0",
+    "VLLM_USE_FLASHINFER_SAMPLER": "0",
+    "VLLM_USE_AOT_COMPILE": "1",
+    "VLLM_USE_V2_MODEL_RUNNER": "1"
+  }
+}

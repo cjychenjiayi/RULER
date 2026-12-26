@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 354 78" role="img" aria-labelledby="title">
+  <title id="title">RULER</title>
+  <style>
+    .type { fill: #163552 }
+    @media (prefers-color-scheme: dark) { .type { fill: #e6eff9 } }
+  </style>
+  <g fill="none" stroke-linecap="round" stroke-width="7">
+    <path stroke="#92b8d9" d="M10 39H60M10 39C34 39 28 66 54 66H60"/>
+    <path stroke="#0976b5" d="M10 39C34 39 28 12 54 12H79"/>
+  </g>
+  <circle cx="10" cy="39" r="9" fill="#0976b5"/>
+  <circle cx="59" cy="39" r="8" fill="#579ac9"/>
+  <circle cx="59" cy="66" r="8" fill="#579ac9"/>
+  <path d="M70 1L87 12 70 23Z" fill="#079981"/>
+  <circle cx="58" cy="12" r="9" fill="#079981"/>
+  <g class="type" fill-rule="evenodd">
+    <path id="r" d="M102 12H124C137 12 145 19 145 30C145 38 141 44 134 47L147 66H133L122 49H114V66H102ZM114 23V39H124C130 39 133 36 133 31C133 26 130 23 124 23Z"/>
+    <path d="M154 12H166V43C166 52 170 56 177 56C184 56 188 52 188 43V12H200V43C200 59 191 67 177 67C163 67 154 59 154 43Z"/>
+    <path d="M212 12H224V55H249V66H212Z"/>
+    <path d="M257 12H296V23H269V33H293V44H269V55H296V66H257Z"/>
+    <use href="#r" x="203"/>
+  </g>
+</svg>
